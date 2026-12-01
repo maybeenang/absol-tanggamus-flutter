@@ -27,7 +27,7 @@ class IzinPage extends HookWidget {
               title: 'Pengajuan Izin',
             ),
             Padding(
-              padding: const EdgeInsets.all(20),
+              padding: const EdgeInsets.fromLTRB(20, 4, 20, 28),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -37,27 +37,27 @@ class IzinPage extends HookWidget {
                     "Kategori Izin",
                     style: TextStyle(
                       color: AppColors.blackColor,
-                      fontSize: 18,
-                      fontWeight: FontWeight.w900,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                   const SizedBox(height: 10),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10),
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
                     decoration: BoxDecoration(
                       color: AppColors.whiteColor,
                       border: Border.all(
                         color: AppColors.borderColor,
                         width: 1,
                       ),
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(14),
                     ),
                     child: DropdownButton(
                       underline: const SizedBox(),
                       isExpanded: true,
                       style: const TextStyle(
                         color: AppColors.blackColor,
-                        fontSize: 18,
+                        fontSize: 15,
                       ),
                       value: _kategoriIzin.value,
                       icon: const Icon(Icons.keyboard_arrow_down),
@@ -79,20 +79,20 @@ class IzinPage extends HookWidget {
                     "Keterangan",
                     style: TextStyle(
                       color: AppColors.blackColor,
-                      fontSize: 18,
-                      fontWeight: FontWeight.w900,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                   const SizedBox(height: 10),
                   Container(
-                    padding: const EdgeInsets.symmetric(horizontal: 10),
+                    padding: const EdgeInsets.symmetric(horizontal: 16),
                     decoration: BoxDecoration(
                       color: AppColors.whiteColor,
                       border: Border.all(
                         color: AppColors.borderColor,
                         width: 1,
                       ),
-                      borderRadius: BorderRadius.circular(10),
+                      borderRadius: BorderRadius.circular(14),
                     ),
                     child: TextFormField(
                       maxLines: 5,
@@ -108,8 +108,8 @@ class IzinPage extends HookWidget {
                     "Bukti",
                     style: TextStyle(
                       color: AppColors.blackColor,
-                      fontSize: 18,
-                      fontWeight: FontWeight.w900,
+                      fontSize: 15,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                   const SizedBox(height: 10),
@@ -149,19 +149,19 @@ class IzinPage extends HookWidget {
                       style: ElevatedButton.styleFrom(
                         backgroundColor: AppColors.primaryColor,
                         shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(10),
+                          borderRadius: BorderRadius.circular(14),
                         ),
                         padding: const EdgeInsets.symmetric(
                           horizontal: 20,
-                          vertical: 10,
+                          vertical: 16,
                         ),
                       ),
                       child: const Text(
                         'Kirim Pengajuan',
                         style: TextStyle(
                           color: AppColors.secondaryColor,
-                          fontSize: 18,
-                          fontWeight: FontWeight.w900,
+                          fontSize: 15,
+                          fontWeight: FontWeight.w700,
                         ),
                       ),
                     ),

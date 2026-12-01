@@ -4,7 +4,6 @@ import 'package:absensitanggamus/styles/appstyle.dart';
 import 'package:absensitanggamus/styles/colors.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_hooks/flutter_hooks.dart';
-import 'package:flutter_svg/svg.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 import 'package:intl/intl.dart';
 
@@ -41,15 +40,13 @@ class ClockCard extends HookConsumerWidget {
       ),
       padding: const EdgeInsets.symmetric(
         horizontal: 20,
-        vertical: 10,
+        vertical: 24,
       ),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          SvgPicture.asset(
-            'assets/logo/weather.svg',
-            height: 90,
-          ),
+          const Icon(Icons.schedule_rounded, size: 42, color: AppColors.whiteColor),
+          const SizedBox(width: 20),
           Column(
             children: [
               Text(
@@ -64,7 +61,7 @@ class ClockCard extends HookConsumerWidget {
                 style: const TextStyle(
                   color: AppColors.secondaryColor,
                   fontSize: 35,
-                  fontWeight: FontWeight.w900,
+                  fontWeight: FontWeight.w700,
                 ),
               )
             ],

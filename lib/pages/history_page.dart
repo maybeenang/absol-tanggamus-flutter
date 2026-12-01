@@ -60,14 +60,14 @@ class HistoryPage extends HookConsumerWidget {
             title: "Riwayat Absensi",
           ),
           Padding(
-            padding: const EdgeInsets.all(20),
+            padding: const EdgeInsets.fromLTRB(20, 4, 20, 20),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Container(
                   clipBehavior: Clip.antiAlias,
                   decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(16),
                     color: AppColors.whiteColor,
                     boxShadow: [Appstyle.boxShadowStyle],
                   ),
@@ -130,7 +130,7 @@ class HistoryPage extends HookConsumerWidget {
                                   style: const TextStyle(
                                     color: AppColors.blackColor,
                                     fontSize: 20,
-                                    fontWeight: FontWeight.w900,
+                                    fontWeight: FontWeight.w700,
                                   ),
                                 ),
                                 Text(
@@ -153,19 +153,19 @@ class HistoryPage extends HookConsumerWidget {
                   "Absen Masuk",
                   style: TextStyle(
                     fontSize: 18,
-                    fontWeight: FontWeight.w900,
+                    fontWeight: FontWeight.w700,
                   ),
                 ),
                 const SizedBox(height: 10),
                 Container(
-                  padding: const EdgeInsets.all(10),
+                  padding: const EdgeInsets.all(18),
                   decoration: BoxDecoration(
                     color: AppColors.whiteColor,
                     border: Border.all(
                       color: AppColors.borderColor,
                       width: 1,
                     ),
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(16),
                   ),
                   child: Row(
                     children: [
@@ -173,16 +173,16 @@ class HistoryPage extends HookConsumerWidget {
                         formatedHistoryJamMasuk,
                         style: const TextStyle(
                           fontSize: 20,
-                          fontWeight: FontWeight.w900,
+                          fontWeight: FontWeight.w700,
                           color: AppColors.grayColor,
                         ),
                       ),
                       const Spacer(),
                       const CircleAvatar(
                         radius: 10,
-                        backgroundColor: Colors.green,
+                        backgroundColor: AppColors.primaryColor,
                         child: Icon(
-                          Icons.check,
+                          Icons.schedule_rounded,
                           color: Colors.white,
                           size: 15,
                         ),
@@ -195,19 +195,19 @@ class HistoryPage extends HookConsumerWidget {
                   "Absen Keluar",
                   style: TextStyle(
                     fontSize: 18,
-                    fontWeight: FontWeight.w900,
+                    fontWeight: FontWeight.w700,
                   ),
                 ),
                 const SizedBox(height: 10),
                 Container(
-                  padding: const EdgeInsets.all(10),
+                  padding: const EdgeInsets.all(18),
                   decoration: BoxDecoration(
                     color: AppColors.whiteColor,
                     border: Border.all(
                       color: AppColors.borderColor,
                       width: 1,
                     ),
-                    borderRadius: BorderRadius.circular(10),
+                    borderRadius: BorderRadius.circular(16),
                   ),
                   child: Row(
                     children: [
@@ -215,16 +215,16 @@ class HistoryPage extends HookConsumerWidget {
                         formatedHistoryJamKeluar,
                         style: const TextStyle(
                           fontSize: 20,
-                          fontWeight: FontWeight.w900,
+                          fontWeight: FontWeight.w700,
                           color: AppColors.grayColor,
                         ),
                       ),
                       const Spacer(),
                       const CircleAvatar(
                         radius: 10,
-                        backgroundColor: Colors.green,
+                        backgroundColor: AppColors.primaryColor,
                         child: Icon(
-                          Icons.check,
+                          Icons.schedule_rounded,
                           color: Colors.white,
                           size: 15,
                         ),

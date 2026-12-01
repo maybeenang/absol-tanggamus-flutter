@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 
 class Appstyle {
   static BoxShadow boxShadowStyle = BoxShadow(
-    color: AppColors.grayColor.withOpacity(0.3),
-    blurRadius: 10,
-    offset: const Offset(0, 4),
+    color: AppColors.grayColor.withOpacity(0.12),
+    blurRadius: 18,
+    offset: const Offset(0, 6),
   );
 
   static ButtonStyle buttonStyle = ButtonStyle(

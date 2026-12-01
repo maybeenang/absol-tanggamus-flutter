@@ -24,28 +24,30 @@ class UploadFileButton extends HookConsumerWidget {
         child: InkWell(
           onTap: () async {
             final pickedFile = await getImage();
-            image.value = File(pickedFile!.path);
+            if (pickedFile != null && context.mounted) {
+              image.value = pickedFile;
+            }
           },
           splashColor: AppColors.primaryColor.withOpacity(0.5),
           child: Ink(
-            color: AppColors.borderColor,
+            color: const Color(0xFFE9EEF6),
             child: Center(
               child: image.value == null
                   ? const Column(
                       mainAxisAlignment: MainAxisAlignment.center,
                       children: [
                         Icon(
-                          Icons.upload_file,
+                          Icons.cloud_upload_outlined,
                           color: AppColors.primaryColor,
-                          size: 50,
+                          size: 36,
                         ),
                         SizedBox(height: 10),
                         Text(
-                          'Upload Bukti',
+                          'Pilih bukti dari galeri',
                           style: TextStyle(
                             color: AppColors.primaryColor,
-                            fontSize: 18,
-                            fontWeight: FontWeight.w900,
+                            fontSize: 15,
+                            fontWeight: FontWeight.w600,
                           ),
                         ),
                       ],
@@ -58,9 +60,9 @@ class UploadFileButton extends HookConsumerWidget {
     );
   }
 
-  Future getImage() async {
+  Future<File?> getImage() async {
     final picker = ImagePicker();
     final pickedFile = await picker.pickImage(source: ImageSource.gallery);
-    return File(pickedFile!.path);
+    return pickedFile == null ? null : File(pickedFile.path);
   }
 }

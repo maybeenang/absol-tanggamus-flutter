@@ -40,7 +40,7 @@ class HomePage extends HookConsumerWidget {
           backgroundColor: Colors.transparent,
           labelBehavior: NavigationDestinationLabelBehavior.onlyShowSelected,
           elevation: 0,
-          indicatorColor: AppColors.whiteColor,
+          indicatorColor: const Color(0xFFE0E8F7),
           selectedIndex: currIndex.value,
           height: 60,
           onDestinationSelected: (value) {
@@ -89,7 +89,7 @@ class HomePage extends HookConsumerWidget {
                 Icons.history_outlined,
                 color: AppColors.grayColor,
               ),
-              label: 'Home',
+              label: 'Riwayat',
             ),
           ],
         ),

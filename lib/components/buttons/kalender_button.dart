@@ -24,7 +24,7 @@ class KalenderButton extends HookConsumerWidget {
     return Container(
       clipBehavior: Clip.antiAlias,
       decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(10),
+        borderRadius: BorderRadius.circular(16),
         color: AppColors.whiteColor,
         boxShadow: [Appstyle.boxShadowStyle],
       ),
@@ -56,18 +56,18 @@ class KalenderButton extends HookConsumerWidget {
           },
           child: Ink(
             padding: const EdgeInsets.symmetric(
-              horizontal: 10,
-              vertical: 10,
+              horizontal: 16,
+              vertical: 16,
             ),
             child: Row(
               children: [
                 const CircleAvatar(
-                  radius: 30,
+                  radius: 24,
                   backgroundColor: AppColors.primaryColor,
                   child: Icon(
                     Icons.calendar_today,
                     color: AppColors.secondaryColor,
-                    size: 30,
+                    size: 23,
                   ),
                 ),
                 const SizedBox(width: 20),
@@ -79,15 +79,15 @@ class KalenderButton extends HookConsumerWidget {
                       selectedTanggal.value.toString(),
                       style: const TextStyle(
                         color: AppColors.blackColor,
-                        fontSize: 20,
-                        fontWeight: FontWeight.w900,
+                        fontSize: 17,
+                        fontWeight: FontWeight.w700,
                       ),
                     ),
                     Text(
                       selectedTanggal2.value.toString(),
                       style: const TextStyle(
                         color: AppColors.blackColor,
-                        fontSize: 16,
+                        fontSize: 14,
                       ),
                     ),
                   ],

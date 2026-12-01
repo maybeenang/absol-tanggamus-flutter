@@ -17,11 +17,11 @@ class AbsenButtons extends ConsumerWidget {
         case 1:
           return AppColors.actionColor;
         case 2:
-          return Colors.green;
+          return const Color(0xFF38786B);
         case 3:
-          return Colors.amber;
+          return const Color(0xFF9B6D2E);
         case 4:
-          return Colors.red;
+          return const Color(0xFFA14B51);
         default:
           return Colors.grey;
       }
@@ -35,12 +35,12 @@ class AbsenButtons extends ConsumerWidget {
               await ref.read(absenControllerProvider.notifier).absenMasuk();
             },
             style: ElevatedButton.styleFrom(
-              fixedSize: const Size(200, 200),
+              fixedSize: const Size(180, 180),
               shape: const CircleBorder(),
               backgroundColor: data.statusAbsenId == 1
                   ? AppColors.actionColor
                   : setColorButton(data.statusAbsenId),
-              elevation: 10,
+              elevation: 2,
             ),
             child: Column(
               mainAxisAlignment: MainAxisAlignment.center,
