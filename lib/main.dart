@@ -40,6 +40,12 @@ class App extends HookConsumerWidget {
       theme: ThemeData(
         useMaterial3: true,
         scaffoldBackgroundColor: AppColors.bgColor,
+        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.primaryColor),
+        cardTheme: CardTheme(
+          color: Colors.white,
+          elevation: 1,
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
+        ),
       ),
     );
   }

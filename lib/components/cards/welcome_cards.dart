@@ -1,5 +1,6 @@
 import 'package:absensitanggamus/entity/user_entity.dart';
 import 'package:flutter/material.dart';
+import 'package:absensitanggamus/styles/colors.dart';
 import 'package:hooks_riverpod/hooks_riverpod.dart';
 
 class WelcomeCard extends ConsumerWidget {
@@ -18,7 +19,7 @@ class WelcomeCard extends ConsumerWidget {
               'Selamat Datang,',
               style: TextStyle(
                 fontSize: 20,
-                fontWeight: FontWeight.w900,
+                fontWeight: FontWeight.w700,
                 color: Colors.black,
               ),
             ),
@@ -34,7 +35,8 @@ class WelcomeCard extends ConsumerWidget {
         const Spacer(),
         const CircleAvatar(
           radius: 20,
-          backgroundImage: AssetImage('assets/logo/profile.png'),
+          backgroundColor: Color(0xFFE0E8F7),
+          child: Icon(Icons.person_outline_rounded, color: AppColors.primaryColor),
         ),
       ],
     );

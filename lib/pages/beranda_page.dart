@@ -32,9 +32,9 @@ class BerandaPage extends HookConsumerWidget {
             ),
             const SizedBox(height: 30),
             const ClockCard(),
-            SizedBox(height: MediaQuery.of(context).size.height * 0.1),
+            const SizedBox(height: 32),
             const AbsenButtons(),
-            SizedBox(height: MediaQuery.of(context).size.height * 0.15),
+            const SizedBox(height: 32),
             absenState.maybeWhen(
                 orElse: () => const LoadingAbsenClock(),
                 data: (data) {

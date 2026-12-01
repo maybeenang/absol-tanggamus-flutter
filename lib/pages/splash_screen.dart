@@ -3,34 +3,15 @@ import 'package:flutter/material.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});
-
   @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: AppColors.bgColor,
-      body: SizedBox(
-        width: MediaQuery.of(context).size.width,
-        height: MediaQuery.of(context).size.height,
-        child: const Stack(
-          children: [
-            Align(
-              alignment: Alignment.center,
-              child: Image(
-                image: AssetImage('assets/logo/logo.png'),
-              ),
-            ),
-            Align(
-              alignment: Alignment.bottomCenter,
-              child: Padding(
-                padding: EdgeInsets.only(bottom: 15),
-                child: Image(
-                  image: AssetImage('assets/logo/bottomLogo.png'),
-                ),
-              ),
-            )
-          ],
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => const Scaffold(
+    backgroundColor: AppColors.bgColor,
+    body: Center(child: Column(mainAxisSize: MainAxisSize.min, children: [
+      Icon(Icons.fingerprint_rounded, size: 72, color: AppColors.primaryColor),
+      SizedBox(height: 12),
+      Text('Ruang Presensi', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.primaryColor)),
+      SizedBox(height: 6),
+      Text('Ruang kerja tim Anda', style: TextStyle(color: AppColors.grayColor)),
+    ])),
+  );
 }

@@ -9,17 +9,17 @@ class AppBarCustom extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Container(
-      padding: const EdgeInsets.all(20),
+      padding: const EdgeInsets.fromLTRB(24, 24, 24, 20),
       width: double.infinity,
       decoration: const BoxDecoration(
-        color: AppColors.primaryColor,
+        color: AppColors.bgColor,
       ),
       child: Text(
         title,
         style: const TextStyle(
-          color: AppColors.whiteColor,
+          color: AppColors.primaryColor,
           fontSize: 20,
-          fontWeight: FontWeight.w900,
+          fontWeight: FontWeight.w700,
         ),
       ),
     );

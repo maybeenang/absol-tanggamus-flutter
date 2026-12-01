@@ -32,7 +32,9 @@ class LoginPage extends HookConsumerWidget {
               child: Column(
                 children: [
                   const SizedBox(height: 80),
-                  const Image(image: AssetImage('assets/logo/logo.png')),
+                  const Icon(Icons.fingerprint_rounded, size: 72, color: AppColors.primaryColor),
+                  const SizedBox(height: 12),
+                  const Text('Ruang Presensi', style: TextStyle(fontSize: 24, fontWeight: FontWeight.w700, color: AppColors.primaryColor)),
                   const SizedBox(height: 50),
                   const Text(
                     'Silahkan masuk dengan NIP dan Password',
@@ -121,9 +123,7 @@ class LoginPage extends HookConsumerWidget {
                       alignment: Alignment.bottomCenter,
                       child: Padding(
                         padding: EdgeInsets.only(bottom: 20),
-                        child: Image(
-                          image: AssetImage('assets/logo/bottomLogo.png'),
-                        ),
+                        child: Text('Ruang kerja tim Anda', style: TextStyle(color: AppColors.grayColor)),
                       ),
                     ),
                   )

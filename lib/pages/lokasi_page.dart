@@ -29,16 +29,20 @@ class LokasiPage extends HookConsumerWidget {
             title: "Titik Lokasi",
           ),
           locationState.when(data: (data) {
-            return Padding(
-              padding: const EdgeInsets.all(20),
+            if (data == null) {
+              return const Expanded(child: Center(child: Text('Lokasi belum tersedia')));
+            }
+            return Expanded(child: SingleChildScrollView(
+              padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   // ignore: sized_box_for_whitespace
-                  Container(
-                    // padding: const EdgeInsets.all(10),
+                  ClipRRect(
+                    borderRadius: BorderRadius.circular(18),
+                    child: SizedBox(
                     width: double.infinity,
-                    height: 500,
+                    height: MediaQuery.of(context).size.height * 0.45,
                     child: GoogleMap(
                       scrollGesturesEnabled: false,
                       rotateGesturesEnabled: false,
@@ -48,9 +52,10 @@ class LokasiPage extends HookConsumerWidget {
                       myLocationButtonEnabled: false,
                       onMapCreated: _onMapCreated,
                       initialCameraPosition: CameraPosition(
-                        target: LatLng(data!.latitude, data.longitude),
+                        target: LatLng(data.latitude, data.longitude),
                         zoom: 15.0,
                       ),
+                    ),
                     ),
                   ),
                   const SizedBox(height: 20),
@@ -58,25 +63,25 @@ class LokasiPage extends HookConsumerWidget {
                     "Titik Koordinat",
                     style: TextStyle(
                       color: AppColors.primaryColor,
-                      fontSize: 20,
-                      fontWeight: FontWeight.w900,
+                      fontSize: 17,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                   const SizedBox(height: 10),
                   Container(
                     width: double.infinity,
                     padding: const EdgeInsets.symmetric(
-                      horizontal: 10,
-                      vertical: 10,
+                      horizontal: 16,
+                      vertical: 18,
                     ),
                     decoration: BoxDecoration(
                       borderRadius: const BorderRadius.all(
-                        Radius.circular(5),
+                        Radius.circular(14),
                       ),
                       color: AppColors.whiteColor,
                       border: Border.all(
-                        color: AppColors.primaryColor,
-                        width: 2,
+                        color: AppColors.borderColor,
+                        width: 1,
                       ),
                     ),
                     child: Text(
@@ -89,7 +94,7 @@ class LokasiPage extends HookConsumerWidget {
                   ),
                 ],
               ),
-            );
+            ));
           }, error: (error, stackTrace) {
             return Expanded(child: Center(child: Text(error.toString())));
           }, loading: () {
